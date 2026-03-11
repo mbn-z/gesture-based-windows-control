@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎛️ Gesture & Head Tilt Control System
 
 A computer vision project that enables users to **control system volume, screen brightness, and application switching** using **hand gestures and head tilt movements**. This project combines **OpenCV**, **MediaPipe**, **PyAutoGUI**, and **PyCaw** to create a futuristic, touch-free control system.
@@ -114,3 +115,6 @@ This project is licensed under the **MIT License**.
 ---
 
 Made with ❤️ using Python, OpenCV & MediaPipe.
+=======
+# gesture-based-windows-control
+>>>>>>> 0b663757b8a5d63995ee0ed1ee41d478e9581d20
